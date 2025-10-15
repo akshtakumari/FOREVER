@@ -24,7 +24,7 @@ const Footer = () => {
           <p className='text-xl font-medium mb-5'>GET IN TOUCH</p>
           <ul className='flex flex-col gap-1 text-gray-600'>
             <li>+91 415 555-0132</li>
-            <li>vivek@gmail.com</li>
+            <li>akshtayadav2002@gmail.com</li>
           </ul>
         </div>
       </div>
